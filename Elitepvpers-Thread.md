@@ -1,0 +1,1 @@
+[https://www.elitepvpers.com/forum/flyff-hacks-bots-cheats-exploits-macros/4178376-release-ftool-script.html](https://www.elitepvpers.com/forum/flyff-hacks-bots-cheats-exploits-macros/4178376-release-ftool-script.html)
